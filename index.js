@@ -453,6 +453,15 @@ document.addEventListener('DOMContentLoaded', () => {
     };
 
     const certificatesData = {
+        'cert-sqld': {
+            title: 'SQL 개발자 (SQLD)',
+            agency: '한국데이터산업진흥원',
+            date: '2026.12.04 (유효기간: 2028.12.04)',
+            number: 'SQLD-063005455',
+            desc: '데이터 모델링의 이해와 SQL 기본 및 활용 역량을 검증하는 국가공인 자격입니다.',
+            imgUrl: 'assets/certificates/sqld.png',
+            pdfUrl: 'assets/certificates/sqld.pdf'
+        },
         'cert-adsp': {
             title: '데이터분석준전문가 (ADsP)',
             agency: '한국데이터산업진흥원',
